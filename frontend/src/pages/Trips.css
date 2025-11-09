@@ -1,0 +1,82 @@
+.trips-page {
+  padding: 40px 0;
+  min-height: calc(100vh - 70px);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  color: #1F2937;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #1F2937;
+}
+
+.empty-state p {
+  color: #6B7280;
+  margin-bottom: 24px;
+}
+
+.trips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.trip-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  display: block;
+  color: inherit;
+}
+
+.trip-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.trip-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #1F2937;
+}
+
+.trip-destination {
+  color: #4F46E5;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.trip-dates {
+  color: #6B7280;
+  margin-bottom: 8px;
+}
+
+.trip-budget {
+  color: #10B981;
+  font-weight: 500;
+  margin-top: 12px;
+}
+
